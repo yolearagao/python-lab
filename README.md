@@ -1,5 +1,7 @@
 # Python Lab — Analisador de frequência escolar
 
+[![Python CI](https://github.com/yolearagao/python-lab/actions/workflows/python-ci.yml/badge.svg)](https://github.com/yolearagao/python-lab/actions/workflows/python-ci.yml)
+
 Projeto demonstrativo de automação e análise de registros escolares com Python, desenvolvido com apoio de IA para estudo e portfólio. Os dados são fictícios; não há vínculo com sistemas institucionais.
 
 ## Funcionalidades
